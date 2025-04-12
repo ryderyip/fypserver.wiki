@@ -1,1 +1,1 @@
-See the fyp repo for more info on the project.
+For more info on the project see this repo https://github.com/ryderyip/fyp
